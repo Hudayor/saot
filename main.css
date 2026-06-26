@@ -1,0 +1,53 @@
+/* Barcha standart chekkalar va paddinglarni nolga tushiramiz */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #0b0c10; 
+    font-family: 'Georgia', serif; 
+    overflow: hidden;
+}
+
+
+/* Orqa fon rasmi va uni biroz qoraytirish (overlay) */
+.background-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    /* Rasm linkini xohlagan rasmingizga almashtirishingiz mumkin */
+    background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.438)), 
+                url('./2025-start-barcelona.avif') no-repeat center center/cover;
+    z-index: -1;
+}
+
+/* Soat va sana uchun konteyner */
+.clock-container {
+    text-align: center;
+    color: #ffffff;
+    text-shadow: 0px 4px 20px rgba(0, 0, 0, 0.8); /* Matn orqasidagi soya */
+    user-select: none;
+}
+
+/* Sana uslubi */
+.date-display {
+    font-size: 1.5rem;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+    opacity: 0.85;
+}
+
+/* Soat uslubi */
+.clock-display {
+    font-size: 6.5rem;
+    font-weight: bold;
+    letter-spacing: -2px;
+}
